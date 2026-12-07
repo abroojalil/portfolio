@@ -1,9 +1,4 @@
 import self from "../img/self.png"
-import mock1 from "../img/mock1.png"
-import mock2 from "../img/mock2.png"
-import mock3 from "../img/mock3.png"
-import mock4 from "../img/mock4.png"
-import mock5 from "../img/mock5.png"
 
 /* Hi there! Thanks for checking out my portfolio template. Be sure to read the comments to get a better understanding of
 how to make this template work best for you! */
@@ -89,34 +84,24 @@ export const info = {
     ],
     portfolio: [ // This is where your portfolio projects will be detailed
         {
-            title: "Speech to Text, Converse Smartly",
-            live: "https://app.conversesmartly.com/", //this should be a link to the live version of your project, think github pages, netlify, heroku, etc. Or your own domain, if you have it.
-            source: "https://github.com/abroojalil", // this should be a link to the **repository** of the project, where the code is hosted.
-            image: mock1
+            title: "Speech-to-text transcription app",
+            description: "Record or upload audio and get a transcript with keyword and sentiment insights."
         },
         {
-            title: "Groq, Websilo (Secure Document Portal)",
-            live: "https://support.groq.com/#/login",
-            source: "https://github.com/paytonjewell",
-            image: mock2
+            title: "Secure document portal",
+            description: "Customer portal with account login for secure access to documents."
         },
         {
-            title: "Smart Vision",
-            live: "https://smartvision.folio3.com/",
-            source: "https://github.com/abroojalil",
-            image: mock3
+            title: "Computer vision showcase platform",
+            description: "Demos for object detection, face detection, action recognition and colorization."
         },
         {
-            title: "Ludex , webapp",
-            live: "https://app.ludex.com/login",
-            source: "https://github.com/abroojalil",
-            image: mock4
+            title: "Customer web application",
+            description: "Web app with account sign-in, companion to mobile apps."
         },
         {
-            title: "CypherEye",
-            live: "https://cyphereye.com/",
-            source: "https://github.com/abroojalil",
-            image: mock5
+            title: "Secure transaction platform",
+            description: "Web presence for a platform handling secured transactions between businesses and users."
         }
     ]
 }
